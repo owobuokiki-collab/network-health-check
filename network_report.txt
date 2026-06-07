@@ -1,0 +1,28 @@
+=======================================
+NETWORK HEALTH CHECK REPORT
+=======================================
+
+1. SERVER INFORMATION
+Hostname      : DESKTOP-36S1764
+Current User  : HP
+Date & Time   : Sun Jun  7 22:42:32 WCAST 2026
+
+2. NETWORK INFORMATION
+IP Address      : 
+Default Gateway : 
+DNS Server      : 
+
+3. INTERNET CONNECTIVITY
+Internet Connectivity : DOWN
+
+4. DNS RESOLUTION
+DNS Resolution : WORKING
+
+5. WEBSITE AVAILABILITY
+google.com : DOWN
+github.com : DOWN
+amazon.com : DOWN
+
+=======================================
+Report Generated Successfully
+=======================================
